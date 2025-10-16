@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Правильная подсветка</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #333;
+            padding: 8px 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        .letter {
+            background-color: #e6e6e6;
+            font-weight: bold;
+        }
+
+        .zero {
+            color: #aaa;
+            background-color: #f9f9f9;
+        }
+
+        .max {
+            background-color: #d4edda;
+            /* светло-зелёный */
+        }
+
+        .min {
+            background-color: #f8d7da;
+            /* светло-розовый */
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <h1>ИП-208</h1>
+        <thead>
+            <tr>
+                <th>Буква</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>10</th>
+                <th>11</th>
+                <th>12</th>
+                <th>13</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="letter">А</td>
+                <td class="min">1</td>
+                <td>8</td>
+                <td class="max">8</td>
+                <td class="min">1</td>
+                <td>6</td>
+                <td class="min">2</td>
+                <td>2</td>
+                <td>6</td>
+                <td class="max">14</td>
+                <td class="max">7</td>
+                <td>8</td>
+                <td class="max">14</td>
+                <td class="min">6</td>
+            </tr>
+            <tr>
+                <td class="letter">Б</td>
+                <td>3</td>
+                <td class="max">9</td>
+                <td class="min">1</td>
+                <td class="min">1</td>
+                <td class="min">5</td>
+                <td class="max">11</td>
+                <td class="max">12</td>
+                <td class="max">7</td>
+                <td>3</td>
+                <td>5</td>
+                <td class="max">14</td>
+                <td class="min">1</td>
+                <td class="max">10</td>
+            </tr>
+            <tr>
+                <td class="letter">В</td>
+                <td class="max">13</td>
+                <td class="min">1</td>
+                <td>6</td>
+                <td>3</td>
+                <td class="max">8</td>
+                <td class="max">11</td>
+                <td>2</td>
+                <td class="zero">0</td>
+                <td class="min">1</td>
+                <td class="zero">0</td>
+                <td class="zero">0</td>
+                <td>3</td>
+                <td class="zero">0</td>
+            </tr>
+            <tr>
+                <td class="letter">Г</td>
+                <td class="zero">0</td>
+                <td class="zero">0</td>
+                <td class="min">1</td>
+                <td class="max">11</td>
+                <td class="zero">0</td>
+                <td class="zero">0</td>
+                <td class="min">1</td>
+                <td class="min">1</td>
+                <td class="min">1</td>
+                <td class="max">7</td>
+                <td class="zero">0</td>
+                <td>4</td>
+                <td class="zero">0</td>
+            </tr>
+            <tr>
+                <td class="letter">Д</td>
+                <td class="zero">0</td>
+                <td class="zero">0</td>
+                <td>2</td>
+                <td class="min">1</td>
+                <td class="zero">0</td>
+                <td>3</td>
+                <td class="zero">0</td>
+                <td>3</td>
+                <td class="min">1</td>
+                <td class="zero">0</td>
+                <td class="min">1</td>
+                <td class="min">1</td>
+                <td class="zero">0</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

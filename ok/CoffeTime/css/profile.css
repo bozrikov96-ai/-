@@ -1,0 +1,96 @@
+@import url('variables.css');
+
+
+.profile-container {
+    max-width: 800px;
+    margin: auto;
+    background: rgb(255, 250, 240);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    background: linear-gradient(to right, var(--brown), var(--dark-brown));
+    color: var(--text-2);
+    padding: 30px;
+    text-align: center;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--text-2);
+    margin: 0 auto 15px;
+    display: block;
+}
+
+.name {
+    font-size: 28px;
+    margin: 10px 0 5px;
+    color: var(--text-2);
+}
+
+.username {
+    font-size: 18px;
+    color: var(--addit-text);
+    margin-bottom: 10px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.info-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: var(--dark-brown);
+}
+
+.info-item p {
+    margin: 0;
+    color: var(--text-2);
+    font-size: 18px;
+}
+
+.orders-section {
+    padding: 20px;
+    background-color: rgb(255, 250, 240);
+    border-top: 1px solid #e0d4c3;
+}
+
+.orders-section h2 {
+    color: var(--dark-brown);
+    margin-top: 0;
+}
+
+.order-item {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.order-item h4 {
+    margin: 0 0 5px 0;
+    color: var(--brown);
+}
+
+.order-item p {
+    margin: 0;
+    color: var(--addit-text);
+    font-size: 14px;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    color: var(--addit-text);
+    background-color: var(--dark-brown);
+}
